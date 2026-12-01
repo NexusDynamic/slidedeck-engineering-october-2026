@@ -109,14 +109,10 @@
     </figure>
     <aside class="notes">
         <p>
-            This talk is about my PhD project: a collaboration between cognitive
-            science and engineering.
+            This talk is about my PhD project which is a collaboration between
+            cognitive science and engineering.
         </p>
-        <p>
-            The question comes from cognitive science, how people coordinate in
-            groups, and answering it meant building things: a game, and the
-            timing to line it up with everyone's EEG.
-        </p>
+        <p></p>
     </aside>
 </section>
 
@@ -153,8 +149,8 @@
             experiments...
         </p>
         <p>
-            [next] ...to real life, where we coordinate for our profession and
-            for recreation.
+            [next] ...to real life, where we coordinate for our professions and
+            our recreations .
         </p>
         <p>[keep this one fast]</p>
     {/snippet}
@@ -172,12 +168,23 @@
                 the alignment of people's actions in time; it arises naturally
                 when people coordinate <Cite text={refs.vesper2010} />
             </p>
-            <svg viewBox="0 0 420 120" role="img" aria-label="Two people's actions lining up in time">
+            <svg
+                viewBox="0 0 420 120"
+                role="img"
+                aria-label="Two people's actions lining up in time"
+            >
                 {#each [30, 86] as y, k (y)}
                     <text class="who" x="0" y={y + 5}>{k ? "B" : "A"}</text>
                     <line class="track" x1="28" y1={y} x2="420" y2={y} />
                     {#each beats as t, i (i)}
-                        <rect class="beat" x={t + (k ? jitter[i] : 0)} y={y - 14} width="18" height="28" rx="4" />
+                        <rect
+                            class="beat"
+                            x={t + (k ? jitter[i] : 0)}
+                            y={y - 14}
+                            width="18"
+                            height="28"
+                            rx="4"
+                        />
                     {/each}
                 {/each}
                 {#each beats as t, i (i)}
@@ -190,13 +197,25 @@
             <p>
                 the simultaneous measurement of brain activity from several
                 people: their brains align too <Cite
-                    text={[refs.cui2012, refs.czeszumski2022, refs.schilbach2025]}
+                    text={[
+                        refs.cui2012,
+                        refs.czeszumski2022,
+                        refs.schilbach2025,
+                    ]}
                 />
             </p>
-            <svg viewBox="0 0 420 120" role="img" aria-label="Three people's EEG recorded at once on one time axis">
+            <svg
+                viewBox="0 0 420 120"
+                role="img"
+                aria-label="Three people's EEG recorded at once on one time axis"
+            >
                 {#each waves as d, k (k)}
                     <circle class="head" cx="12" cy={20 + k * 40} r="11" />
-                    <path class="wave" {d} transform="translate(0 {20 + k * 40})" />
+                    <path
+                        class="wave"
+                        {d}
+                        transform="translate(0 {20 + k * 40})"
+                    />
                 {/each}
                 <line class="now" x1="250" y1="2" x2="250" y2="118" />
             </svg>
@@ -209,21 +228,23 @@
     </p>
     {#snippet notes()}
         <p>
-            That coordination gives rise to synchrony. Synchrony is the
-            alignment of people's actions in time, and it arises naturally when
-            people coordinate: we fall into step, we time our movements to each
-            other. In behaviour it's easy to see and to measure.
+            That every-day coordination gives rise to synchrony. Synchrony in
+            this case, meaning the alignment of people's actions in time, and it
+            arises naturally when people coordinate: we fall into step, we time
+            our movements to each other. In behaviour, this synchrony is easy to
+            see and to measure.
         </p>
         <p>
-            We also see this in the brain, which we've been able to record due
-            to the development of hyperscanning: the simultaneous measurement of
-            brain activity from several people at once. When people cooperate,
-            their brain activity is more aligned than when they work alone.
+            ...And we also see the same kind of alingment in the brain, which
+            we're able to record by the simultaneous measurement of brain
+            activity from several people at once, or, hyperscanning. And there's
+            results showing that when people cooperate, their brain activity is
+            more aligned than when they work alone.
         </p>
         <p>
-            But nearly all of that work is in pairs. There are only a handful
-            of studies of groups, so how groups coordinate, in something that
-            looks like the real world, is still open.
+            But nearly all of that work is in pairs. There are only a handful of
+            studies of groups, so the way groups coordinate, in something that
+            looks like a real world situation, is still open.
         </p>
     {/snippet}
 </Slide>
@@ -277,31 +298,30 @@
     {#snippet notes()}
         <p>
             Why video games? Lab tasks are controlled but artificial, and mostly
-            pairs; real life is natural, but hard to control or time-lock.
-            Video games sit in between.
+            pairs; real life is natural, but hard to control or time-lock. Video
+            games sit in between.
         </p>
         <ul>
             <li>
-                Players interact in real time with nothing scripted, like in the
-                real world.
+                Players interact in real time with without scripted
+                interactions, like in the real world.
             </li>
             <li>
-                Teams give cooperation within and competition between at the
-                same time, as in team sports.
+                Using teams results in cooperation within a team and competition
+                between teams at the same time, very similar to sports.
             </li>
             <li>
                 Every player sees the same screen, and every input is logged
                 with its time.
             </li>
             <li>
-                We decide who is on which team, how skilled the teams are, and
-                what players know about each other.
+                We decide who is on which team, the skill composition, and what
+                players know about each other.
             </li>
-            <li>They're engaging, and need no training.</li>
+            <li>
+                Games can also be (hopefully) engaging, and exploration is a
+                part of it.
+            </li>
         </ul>
-        <p>
-            And because the game is just an app, the same paradigm can go out of
-            the lab with portable EEG.
-        </p>
     {/snippet}
 </Slide>

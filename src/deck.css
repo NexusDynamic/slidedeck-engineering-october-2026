@@ -807,11 +807,11 @@ html:not(.reveal-print) .reveal .split.result.beh .body:has(> .plot.fragment:not
 }
 .reveal .cond-card.control {
 	--bar: var(--c-control);
-	grid-column: 2;
+	grid-column: 3;
 }
 .reveal .cond-card.matched {
 	--bar: var(--c-matched);
-	grid-column: 3;
+	grid-column: 2;
 }
 .reveal .cond-card.mismatched {
 	--bar: linear-gradient(to right, var(--c-mismatched) 50%, var(--c-mismatched-low) 50%);

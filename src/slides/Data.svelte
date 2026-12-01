@@ -52,27 +52,26 @@
     </figure>
     {#snippet notes()}
         <p>
+            So we get all these data, what can we do with it. Well, data
+            collection and analysis is still on-going, but I am very happy to
+            show you some preliminary results, and for this talk I'll mainly
+            focus on coupling between participants.
+        </p>
+        <p>
             By coupling I mean: responses or actions that are aligned with, or
-            similar to, those of the people on your team. (Not coupling in the
-            oscillator sense; that's a later analysis.)
+            similar to, those of the people on your team.
         </p>
         <p>
-            Left: each player's button presses as a signal, right +1, left −1,
-            nothing 0, smoothed with a Gaussian (σ = 150 ms), and correlated
-            between two players over each trial.
+            Here you can see an example 6 second window into two players button
+            presses during a trial. We can encode the left and right, apply some
+            smoothing and correlate them together.
         </p>
         <p>
-            [next] Key: own team = two players on the same team, steering the
-            same paddle. Other team = the opponents in the same game. Other
-            group = someone from a different session. Time-shifted = surrogate
-            data: own team, one signal circularly shifted by at least 10 s, so
-            any alignment is chance.
-        </p>
-        <p>
-            Teammates' inputs correlate: own − other team Δr = 0.31, permutation
-            p &lt; .0001. Other team, other group and time-shifted are all near
-            zero. Expected, as teammates steer the same paddle: a check of the
-            measure.
+            [next] And we can see, behaviourally, we see a clear pattern
+            emerging where participants button presses (perhaps unsurprisingly
+            when they have shared control of a paddle) correlate much more with
+            their teammates than with the other team, another group, or the
+            circular shifted surrogate data.
         </p>
         <p>
             [next] Zooming in on the own-team column, by condition: main task
@@ -109,8 +108,13 @@
     </div>
     {#snippet notes()}
         <p>
-            Single-item social identification (SISI): "I identify with my team",
-            1–7, before each condition and after each trial.
+            So behaviourally, participants align with their team-mates, but how
+            do they feel about them?
+        </p>
+        <p>
+            Using the Single-item social identification question: "I identify
+            with my team", 1–7, participants answered this before each condition
+            and after each trial that condition.
         </p>
         <ul>
             <li>
@@ -127,10 +131,6 @@
                 winning or losing each trial.
             </li>
         </ul>
-        <p>
-            Exploratory. In teams of four, self-reported identification has not
-            been found to track inter-brain synchrony.
-        </p>
         <p>
             [Stats, if asked: linear mixed models with random intercepts for
             group and participant. Rated vs actual performance is on an extra
@@ -176,28 +176,24 @@
     </figure>
     {#snippet notes()}
         <p>
-            The measure is inter-subject correlation, ISC: we find the component
-            of the EEG, a weighted sum of the electrodes, that is maximally
-            correlated across people (correlated component analysis). It is
-            fitted on all the groups but one and applied to the group left out,
-            so a group's data never decides its own component. Then the
-            correlation of that first component between two people, averaged
-            over trials.
+            And I guess the part everyone's been anxiously waiting for, the
+            brain.
         </p>
         <p>
-            Chance level: surrogate data, made by circularly shifting one
-            person's data in time (by at least 10 s), which keeps the signal but
-            breaks any alignment between the two people.
+            Using inter-subject correlation, ISC, a method to find the component
+            that is maximally correlated across participants.
         </p>
         <p>
-            Own &gt; other team (p &lt; .0001); other team &gt; other group (p =
-            .008); other group slightly above the surrogates. The same ordering
-            as for behaviour, and the same holds for components 2 and 3.
+            Chance level: surrogate data, made by circularly shifting to break
+            time-dependency.
+        </p>
+        <p>
+            And very nice to see that the participants brains and behaviour
+            follow a similar pattern.
         </p>
         <p>
             The topography is the forward projection of the first ISC component:
-            what it looks like on the scalp. Fronto-central positive, posterior
-            negative.
+            what it looks like on the scalp.
         </p>
         <p>
             [the inset] Own team by condition: no differences between the
@@ -205,10 +201,10 @@
             behaviour.
         </p>
         <p>
-            Caveat: teammates also press together and watch the same paddle;
-            shared action and gaze could produce this pattern on their own. Team
-            membership, joint action, shared gaze and environment are all still
-            mixed together here.
+            But there's a lot to disentangle here, of course. Participants on
+            the same team share the game state and paddle and are likely
+            attending to the same areas on the screen. This alone can explain
+            most (if not all) of the correlation.
         </p>
         <p>
             [Preprocessing and the component, if asked: extra slides. 1–40 Hz,

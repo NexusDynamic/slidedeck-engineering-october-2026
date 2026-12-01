@@ -9,18 +9,18 @@
     // colours of the plots' conditions)
     const conditions = [
         {
-            id: "control",
-            name: "Blinded",
-            role: "control",
-            sub: "rank-balanced, but teammates <b>hidden</b>",
-            tests: "knowing your team",
-        },
-        {
             id: "matched",
             name: "Main task",
             role: "",
             sub: "rank-balanced teams, teammates known",
             tests: "",
+        },
+        {
+            id: "control",
+            name: "Blinded",
+            role: "control",
+            sub: "rank-balanced, but teammates <b>hidden</b>",
+            tests: "knowing your team",
         },
         {
             id: "mismatched",
@@ -65,37 +65,32 @@
     </figure>
     {#snippet notes()}
         <p>
-            I've designed a video game intended to be used for social research:
-            Rise Together.
+            So, with the intention of building an experiment that more closely
+            resembles real-world interactions, I've designed a video game
+            intended to be used for social research: Rise Together.
         </p>
         <p>
-            Each player has two buttons, lift left and lift right, and supplies
-            a third of the paddle's maximum lift, so the team only does well if
-            everyone contributes and they find a way to coordinate. Two thumb
-            buttons keep movement and muscle artefacts to a minimum.
+            Each player has only two buttons that they press with their thumbs.
+            Lift Left, Lift Right, which raises the corresponding side of this
+            paddle. Each player (on a 3 person team) contributes 1/3 of the
+            paddle's lift, so the team only does well if everyone works
+            together.
         </p>
         <p>
-            Both teams see each other's progress, so there's cooperation within
-            a team and competition between teams at the same time. No game
-            experience needed, no training, and no prescribed strategy: how a
-            team coordinates is up to the team. Interaction is real time and
-            unscripted, but every press and every game state is logged.
+            Both teams can see each other's progress, so they are competing to
+            get further. Interaction is real time and unscripted, and we record
+            the physics states and button preses throughout the experiment.
         </p>
         <p>
-            We control who is on which team, how skilled the teams are, and what
-            players know about their teammates: the experimental conditions are
-            just settings in the game.
+            It's one Flutter/Dart codebase for tablets, phones, desktop and
+            browser, making it easily portable outside the lab. and I wrote the
+            liblsl dart library, which provides Lab streaming layer
+            functionality and the library and validation are published in the
+            Journal of Open Source Software.
         </p>
         <p>
-            It's one Flutter codebase for tablets, phones, desktop and browser.
-            To line game events up with the EEG I wrote liblsl.dart, which
-            brings Lab Streaming Layer to Dart and Flutter; it's published in
-            the Journal of Open Source Software. So the same game can be used in
-            the lab, and out of it with portable EEG.
-        </p>
-        <p>
-            The question: do people on the same team show enhanced neural and
-            behavioural coordination?
+            With this setup we can ask the question: Do people on the same team
+            show enhanced neural and behavioural coordination?
         </p>
     {/snippet}
 </Slide>
@@ -143,34 +138,33 @@
     </div>
     {#snippet notes()}
         <p>
-            Each person first plays alone; those trials give a skill rank, which
-            we use to build the teams. Then the group stage: three tasks, each
-            with new teams of three.
+            Each person first plays alone; Which besides serving as a practice
+            for participants, allows us to get a ranking of players by skill,
+            which are used to create the conditions where they play in teams.
         </p>
         <ul>
             <li>
-                Main task: rank-balanced teams, and players know who is on their
-                team. This is the one the question is about.
+                In the main task teams are rank-balanced, and players know who
+                is on their team.
             </li>
             <li>
-                Blinded (control): also rank-balanced teams, but players don't
-                know who their teammates are. Controls for knowing your team.
+                In the Blinded control we also have rank-balanced teams, but
+                players don't know who their teammates are.
             </li>
             <li>
-                Skill / rank (control): top 3 vs bottom 3; the high team won
-                nearly every trial (~95%). Controls for a skill difference
-                between the teams.
+                Skill control we put the top 3 vs bottom 3 peforming players on
+                teams; and we saw that the high-performing team won nearly every
+                trial (~95%).
             </li>
         </ul>
         <p>
-            Arbitrary groups are enough for in-group preference (the minimal
-            group paradigm), so teams can be reassigned between tasks.
+            Just a nod to the minimal group paradigm from the 1970s, we can
+            arbitrarily assing people in to groups, and they will start showing
+            group behaviours like in- and out-group biases.
         </p>
         <p>
-            Recorded from everyone: EEG, EMG and IMU; every button press and the
-            game state. Team identification (SISI) before each task and after
-            each trial. Every device is timestamped with LSL and aligned to each
-            EEG recording; screen latencies checked with a photodiode.
+            From the participants, we get EEG, EMG and IMU data, as well as
+            survey responses and all of the in-game interactions.
         </p>
     {/snippet}
 </Slide>

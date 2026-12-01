@@ -46,11 +46,10 @@
     <Links />
     {#snippet notes()}
         <p>
-            So: a naturalistic video-game task in which we can measure EEG from
-            groups. Coupling, on all three levels, is modulated by team: players
-            are more coordinated with their own team; identification is shaped
-            by performance and by knowing who is on your team; and neural
-            coupling is highest within teams.
+            So that's all I have time for, but in summary, we have developed a
+            naturalistic video-game task in which we can measure EEG from
+            groups. We can see across behavioural, psychological and neural
+            data, enhanced coupling within teams, when compared to other teams.
         </p>
         <p>Next:</p>
         <ul>
@@ -59,24 +58,25 @@
                 started that analysis, and we're still collecting data.
             </li>
             <li>
-                Whether ISC is entirely driven by what teammates share: pressing
-                together, watching the same paddle. Partialling out input
-                coupling, EMG/IMU and gaze; social control vs matched is the
-                closest contrast we have (same action, the difference is knowing
-                your team).
+                Whether ISC is entirely driven by shared attention action and
+                stimulus.
             </li>
             <li>
                 The oscillatory dynamics: rhythms are likely to show up in a
-                task like this.
+                task like this. I can mention that just looking at some of the
+                data, it seems like an individual player (high or low
+                performing) can have an significant influence on the whole
+                team's performance, and we may also see leader/follower
+                dynamics.
             </li>
             <li>
-                What the component reflects (backup: EEG, saccades, ICA
-                components).
+                And finally, we need to investigate what the ISC components we
+                find represent cognitively.
             </li>
         </ul>
         <p>
-            I'd be very happy for ideas; the data and code will be open. And
-            now: the lab.
+            I'd be very happy for any ideas and input; all the data and code
+            will be open source
         </p>
     {/snippet}
 </Slide>
